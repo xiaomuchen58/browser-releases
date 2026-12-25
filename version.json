@@ -2,7 +2,7 @@
   "versionCode": 132,
   "versionName": "2.8.52",
   "changelog": "本次更新：\n- 优化在线更新检测，提升新版本发现的及时性与可靠性\n\n感谢您的使用与支持。",
-  "sha256": "390eb36d314380db24c4dedab0b05650c299131be6226d59b1a52c33b5860cd6",
+  "sha256": "d0ff0e996ae9467e8b732d4927e7a721a4f2cd81010ab693ddc2037a1a348dc0",
   "size": 693210,
   "apkUrl": "https://github.com/xiaomuchen58/browser-releases/releases/download/v2.8.52/LilanBrowser-v2.8.52.apk"
 }
