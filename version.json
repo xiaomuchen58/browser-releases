@@ -1,0 +1,8 @@
+{
+  "versionCode": 130,
+  "versionName": "2.8.50",
+  "changelog": "本次更新：\n- 优化在线更新服务，提升检测与下载稳定性\n\n感谢您的使用与支持。",
+  "sha256": "715963a547450d6125adefd9e6f28880b9ed4515383b087d8b4c046c62814045",
+  "size": 693210,
+  "apkUrl": "https://github.com/xiaomuchen58/browser-releases/releases/download/v2.8.50/LilanBrowser-v2.8.50.apk"
+}
